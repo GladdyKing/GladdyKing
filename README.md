@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=34&pause=1000&color=00FFCC&center=true&vCenter=true&width=750&height=100&lines=%F0%9F%91%8B+Hi%2C+I%27m+Davison+Gladson;%E2%9A%A1+A.K.A+Gladdy+King;%F0%9F%A4%96+Bot+%26+Automation+Developer;%F0%9F%92%BB+Node.js+%7C+Python+%7C+Android;%F0%9F%9A%80+Coding+from+my+phone" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=34&pause=1000&color=00FFCC&center=true&vCenter=true&width=750&height=100&lines=Hi%2C+I'm+Davison+Gladson;A.K.A+Gladdy+King;Full+Stack+Developer;WhatsApp+Bots+%7C+Mobile+Apps+%7C+Websites" alt="Typing SVG" />
 </h1>
 
 <p align="center">
@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <b>🚀 Focused on automation, innovation and mobile-driven creativity</b><br>
+  <b>🚀 Full stack developer building bots, mobile apps and websites</b><br>
   <sub>Coding dreams into reality, one script at a time.</sub>
 </p>
 
@@ -21,26 +21,38 @@
   <a href="https://t.me/gladdyking"><img src="https://img.shields.io/badge/Telegram-@gladdyking-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
 </p>
 
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
+
 <p align="center">
-  <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%">
+  <img src="assets/banner.svg" alt="Design. Build. Automate." width="100%">
+</p>
+
+<p align="center">
+  <img src="assets/developer.svg" alt="Animated developer coding on a laptop" width="100%">
 </p>
 
 ## 👨‍💻 About me
 
-I'm **Davison Gladson**, also known online as **Gladdy King**. I'm a junior programmer from Zimbabwe who builds WhatsApp bots, automation tools and mobile-first projects. Most of my development happens on my phone using Termux, a full Linux environment on Android.
+I'm **Davison Gladson**, also known online as **Gladdy King**, a full stack developer from Zimbabwe. I build **WhatsApp bots, mobile apps and websites**, and I code on my laptop using **Visual Studio Code**.
 
-I got into programming by building bots for fun, and it grew into a real passion for automation: making software do the boring work so people don't have to. I like turning ideas into working tools, shipping them, and learning from the people who use and fork them.
+I got into programming by building bots for fun, and it grew into a real passion for automation: making software do the boring work so people don't have to.
 
-- 🔭 I'm building **bots, automation tools and an Android voice assistant**
-- 🌱 I'm learning **full-stack development** and getting stronger in **Node.js and Python**
-- 🤝 I'm open to **collaboration, freelance bot work and junior developer opportunities**
+- 🤖 **WhatsApp bots** with Node.js and Baileys
+- 📱 **Mobile app development** for Android and cross-platform
+- 🌐 **Website development**, front end to back end
+- 🧊 **Responsive and 3D websites**
+- 🤝 Open to **collaboration and freelance work**
 - 🎥 I share tech content on my **YouTube channel, GLADDYTECH**
-- 💬 Ask me about **WhatsApp bots, Baileys, Termux and automation**
-- ⚡ Fun fact: I write real code from a phone, no laptop needed
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
+
+## ✨ Web experiences
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%">
+  <img src="assets/web3d.svg" alt="Responsive and 3D websites" width="100%">
 </p>
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
 ## 🚀 Featured projects
 
@@ -59,112 +71,63 @@ A WhatsApp bot for fun and group management, built in collaboration with Malvin 
 
 ![Stars](https://img.shields.io/github/stars/GladdyKing/GLADDY-XD?style=for-the-badge&color=00FFCC&logo=github) ![Forks](https://img.shields.io/github/forks/GladdyKing/GLADDY-XD?style=for-the-badge&color=00FFCC&logo=github) ![Language](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-### 🍴 Forked and studied
-I also fork well-known open-source bots to study how they work and learn from their code:
-[MALVIN-BXD](https://github.com/GladdyKing/MALVIN-BXD) · [SUBZERO-MD](https://github.com/GladdyKing/SUBZERO-MD)
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%">
-</p>
-
-## 🔧 Currently building
-
-| Project | Description | Status |
-| --- | --- | --- |
-| **GLADDY JARVIS (GJ-001)** | An Android voice AI assistant that wakes on "Hey Jarvis", gives short spoken replies and controls the device | 🛠️ In progress |
-| **RUMI-MINI-V2** | A WhatsApp bot built with Node.js and Baileys, hosted on Render, with a pairing-code website | 🛠️ In progress |
-| **Breakout strategy backtester** | A Python backtester for a breakout trading strategy with ATR stops, using yfinance data | 🛠️ In progress |
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%">
-</p>
-
 ## 🌌 Tech stack
 
-### 🤖 Automation and backend
+### 🤖 WhatsApp bots and back end
 <p>
-  <img src="https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/javascript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" />
-  <img src="https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB" />
-  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Express-404D59?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
+  <img src="https://img.shields.io/badge/Baileys-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Baileys" />
 </p>
 
-### 📱 Mobile and Linux environments
+### 📱 Mobile apps
 <p>
-  <img src="https://img.shields.io/badge/Termux-000000?style=for-the-badge&logo=termux&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/React_Native-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" />
-  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kali-linux&logoColor=white" />
-  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" />
-  <img src="https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white" />
-  <img src="https://img.shields.io/badge/Android_SDK-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
-  <img src="https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white" />
-  <img src="https://img.shields.io/badge/SSH-000000?style=for-the-badge&logo=openssh&logoColor=white" />
+  <img src="https://img.shields.io/badge/React_Native-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React Native" />
+  <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" alt="Expo" />
+  <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android" />
+  <img src="https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white" alt="Gradle" />
 </p>
 
-### 🛠️ Tools, version control and databases
+### 🌐 Websites
 <p>
-  <img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/Visual_Studio_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
-  <img src="https://img.shields.io/badge/Neovim-57A143?style=for-the-badge&logo=neovim&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
-  <img src="https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white" />
-  <img src="https://img.shields.io/badge/Yarn-2C8EBB?style=for-the-badge&logo=yarn&logoColor=white" />
-  <img src="https://img.shields.io/badge/PNPM-F69220?style=for-the-badge&logo=pnpm&logoColor=white" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white" alt="CSS" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Three.js" />
 </p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%">
-</p>
-
-## 🎯 What I'm working towards
-
-- ✅ Build and ship WhatsApp bots that other developers fork and use
-- 🔄 Master **Node.js, Python and full-stack development**
-- 🔄 Finish **GLADDY JARVIS**, my own voice assistant for Android
-- 🔄 Build a strong portfolio with clear READMEs and clean, documented code
-- 🎯 Land a **junior developer role** or freelance projects
-- 🎯 Grow my **GLADDYTECH** YouTube channel with bot and coding tutorials
-
-## 📚 Currently learning
-
-- Full-stack web development
-- TypeScript and REST API design
-- Android development and voice assistants
-- Databases: MongoDB, SQLite and PostgreSQL
-- Docker and deployment
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%">
-</p>
-
-## 🖥️ Dev station
-
+### 🛠️ Databases, deployment and tools
 <p>
-  <img src="https://img.shields.io/badge/Main_Device-Samsung%20Galaxy%20Note%2020%20Ultra-00FFCC?style=for-the-badge&logo=samsung&logoColor=black" />
-  <img src="https://img.shields.io/badge/RAM-12GB%20LPDDR5-grey?style=for-the-badge&logo=samsung&logoColor=white" />
-  <img src="https://img.shields.io/badge/Storage-512GB%20UFS%203.1-grey?style=for-the-badge&logo=icloud&logoColor=white" />
-  <img src="https://img.shields.io/badge/Dev_App-Termux%20(Full%20Linux)-000000?style=for-the-badge&logo=termux&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
+  <img src="https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=vscodium&logoColor=white" alt="VS Code" />
 </p>
 
-### 💡 How I work
-<p>
-  <img src="https://img.shields.io/badge/Bot_Architecture-Expertise-blueviolet?style=for-the-badge&logo=probot&logoColor=white" />
-  <img src="https://img.shields.io/badge/Process_Automation-Driven-brightgreen?style=for-the-badge&logo=zapier&logoColor=white" />
-  <img src="https://img.shields.io/badge/Self_Learning-Constant-blue?style=for-the-badge&logo=bookstack&logoColor=white" />
-</p>
+## 🧩 How it fits together
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%">
-</p>
+```mermaid
+flowchart LR
+    U([Users]) --> W[Websites]
+    U --> M[Mobile apps]
+    U --> B[WhatsApp bots]
+    W --> A[Node.js / Python back end]
+    M --> A
+    B --> A
+    A --> D[(Database)]
+```
+
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
 ## 📊 GitHub stats
 
@@ -174,12 +137,10 @@ I also fork well-known open-source bots to study how they work and learn from th
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=GladdyKing&theme=tokyonight" width="100%" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com/?user=GladdyKing&theme=tokyonight" width="100%" alt="GitHub streak" />
 </p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%">
-</p>
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
 ## 🤝 Collaboration
 
@@ -198,9 +159,7 @@ I'm happy to work with other developers. You're welcome to:
 - 💼 **LinkedIn:** [Davison Gladson](https://www.linkedin.com/in/davison-gladson-a98a96443)
 - ✈️ **Telegram:** [@gladdyking](https://t.me/gladdyking)
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%">
-</p>
+<p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
 ## 🌐 Connect with the King
 
