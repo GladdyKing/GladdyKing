@@ -131,6 +131,8 @@ flowchart LR
 
 ## 📊 GitHub stats
 
+[![committers.top badge](https://user-badge.committers.top/zimbabwe/GladdyKing.svg)](https://user-badge.committers.top/zimbabwe/GladdyKing)
+
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=GladdyKing&show_icons=true&theme=tokyonight&count_private=true" height="180" alt="GitHub stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GladdyKing&layout=compact&theme=tokyonight" height="180" alt="Top languages" />
